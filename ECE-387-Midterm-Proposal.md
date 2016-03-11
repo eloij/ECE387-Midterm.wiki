@@ -1,5 +1,5 @@
 ## **Proposal**
-For my midterm project, I plan to connect two different microcontrollers (one Arduino UNO and one Arduino Mega) using Bluetooth, this should be done in a way that permits the communication on both sides, not a Master-Slave relationship. To show this, the Arduino UNO will use the ADC port to verify the voltage in one potentiometer, and it will transmit this values through the Bluetooth to the Arduino Mega. The second then will display the value received in an LCD screen. A push-button will be connected to the Arduino Mega, and once pressed, a signal will be transmitted through Bluetooth to the Arduino UNO, and this one will cut the energy on the potentiometer using a transistor.
+For my midterm project, I plan to connect two different microcontrollers (one Arduino UNO and one Arduino Mega) using Bluetooth, this should be done in a way that permits the communication on both sides. To show this, the Arduino UNO will use the ADC port to verify the voltage in one potentiometer, and it will transmit this values through the Bluetooth to the Arduino Mega. The second then will display the value received in an LCD screen. A push-button will be connected to the Arduino Mega, and once pressed, a signal will be transmitted through Bluetooth to the Arduino UNO, and this one will cut the energy on the potentiometer using a transistor.
 
 
 ## **Components:**
