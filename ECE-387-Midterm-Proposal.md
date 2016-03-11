@@ -3,8 +3,8 @@ For my midterm project, I plan to connect two different microcontrollers (one Ar
 
 
 ## **Components:**
-* Ono HC-05 Wireless Bluetooth Host Serial Transceiver;
-* Ono HC-06 Wireless Bluetooth Serial Transceiver;
+* One HC-05 Wireless Bluetooth Host Serial Transceiver;
+* One HC-06 Wireless Bluetooth Serial Transceiver;
 * One SainSmart LCD Module (20x4);
 * One Arduino UNO R3 Board Module;
 * One Arduino Ximico Mega 2560 R3;
